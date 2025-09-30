@@ -1,3 +1,4 @@
+cat > README.md << 'EOF'
 # comics-catalog-sql
 MySQL script to recreate a comics catalog (characters, authors, countries) and query it instantly. Includes seed data.
 
